@@ -1,0 +1,14 @@
+# streamlit==1.28.0
+# pandas==1.5.3
+# python-dotenv==1.0.0
+# google-generativeai==0.3.0
+# pydantic==1.10.12
+# python-multipart==0.0.6
+# numpy==1.24.3  # This version has pre-built wheels
+
+# streamlit==1.28.0
+# pandas==1.5.3
+# python-dotenv==1.0.0
+google-genai==0.3.0
+# pydantic==1.10.12
+# python-multipart==0.0.6
